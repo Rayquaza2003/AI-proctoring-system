@@ -1,8 +1,8 @@
-from groq import Groq
+import os
+from openai import OpenAI
 
-API_KEY = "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"
 
-client = Groq(api_key=API_KEY)
+client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
 
 
 def llamaCAM(similarity, ppl1, ppl2):
@@ -22,7 +22,7 @@ def llamaCAM(similarity, ppl1, ppl2):
             },
         ],
         temperature=0,
-        model="llama-3.1-70b-versatile",
+        model="nvidia/nemotron-3.5-lightning:free",
         stream=False,
     )
 

@@ -1,0 +1,8 @@
+streamlit
+openai
+pillow
+opencv-python
+scikit-image
+psutil
+numpy
+pyaudio
